@@ -1,11 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title> 11:11 Make A Wish Cafe</title>
+
+  <title>11:11 Make A Wish Cafe</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
   <style>
@@ -24,6 +29,17 @@
       overflow-x:hidden;
     }
 
+    img{
+      max-width:100%;
+      display:block;
+    }
+
+    section{
+      padding:90px 8%;
+    }
+
+    /* NAVBAR */
+
     nav{
       width:100%;
       padding:18px 8%;
@@ -34,9 +50,9 @@
       top:0;
       left:0;
       z-index:999;
-      background:rgba(255,255,255,0.8);
+      background:rgba(255,255,255,0.92);
       backdrop-filter:blur(10px);
-      box-shadow:0 2px 10px rgba(0,0,0,0.05);
+      box-shadow:0 2px 12px rgba(0,0,0,0.05);
     }
 
     .logo{
@@ -53,15 +69,16 @@
     }
 
     .logo h2{
-      font-family:'Playfair Display', serif;
-      color:#9d4e42;
       font-size:28px;
+      color:#9d4e42;
+      font-family:'Playfair Display',serif;
     }
 
     nav ul{
       display:flex;
-      gap:25px;
+      gap:22px;
       list-style:none;
+      flex-wrap:wrap;
     }
 
     nav ul li a{
@@ -75,6 +92,8 @@
       color:#9d4e42;
     }
 
+    /* HERO */
+
     .hero{
       min-height:100vh;
       display:flex;
@@ -82,9 +101,14 @@
       align-items:center;
       text-align:center;
       padding:140px 8% 80px;
+
       background:
-      linear-gradient(rgba(255,255,255,0.6),rgba(255,255,255,0.7)),
+      linear-gradient(
+        rgba(255,255,255,0.65),
+        rgba(255,255,255,0.7)
+      ),
       url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1400&auto=format&fit=crop');
+
       background-size:cover;
       background-position:center;
     }
@@ -96,28 +120,29 @@
 
     .hero-logo{
       width:170px;
+      margin:auto;
       margin-bottom:25px;
       border-radius:50%;
-      box-shadow:0 8px 25px rgba(0,0,0,0.12);
+      box-shadow:0 8px 25px rgba(0,0,0,0.15);
     }
 
     .hero h1{
       font-size:72px;
       color:#8a3f35;
-      font-family:'Playfair Display', serif;
+      font-family:'Playfair Display',serif;
     }
 
     .hero p{
       margin-top:20px;
       font-size:20px;
       line-height:1.8;
-      color:#4e4e4e;
+      color:#555;
     }
 
     .hero-btns{
       margin-top:35px;
       display:flex;
-      gap:20px;
+      gap:18px;
       justify-content:center;
       flex-wrap:wrap;
     }
@@ -126,11 +151,10 @@
       padding:14px 30px;
       border:none;
       border-radius:50px;
-      cursor:pointer;
+      text-decoration:none;
       font-size:16px;
       font-weight:600;
       transition:0.4s;
-      text-decoration:none;
       display:inline-block;
     }
 
@@ -145,9 +169,9 @@
     }
 
     .secondary{
-      border:2px solid #9d4e42;
-      color:#9d4e42;
       background:white;
+      color:#9d4e42;
+      border:2px solid #9d4e42;
     }
 
     .secondary:hover{
@@ -155,9 +179,7 @@
       color:white;
     }
 
-    section{
-      padding:90px 8%;
-    }
+    /* SECTION TITLE */
 
     .section-title{
       text-align:center;
@@ -167,7 +189,7 @@
     .section-title h2{
       font-size:48px;
       color:#8a3f35;
-      font-family:'Playfair Display', serif;
+      font-family:'Playfair Display',serif;
     }
 
     .section-title p{
@@ -175,9 +197,11 @@
       color:#666;
     }
 
+    /* MENU */
+
     .menu-grid{
       display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
       gap:30px;
     }
 
@@ -207,10 +231,11 @@
       display:flex;
       justify-content:space-between;
       margin-bottom:6px;
+      gap:10px;
     }
 
     .menu-item h4{
-      font-size:19px;
+      font-size:18px;
     }
 
     .menu-item span{
@@ -224,6 +249,49 @@
       line-height:1.6;
     }
 
+    /* REFRESHMENT */
+
+    .catalog-section{
+      background:#f6f1ec;
+    }
+
+    .catalog-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .catalog-card{
+      background:white;
+      padding:35px;
+      border-radius:28px;
+      box-shadow:0 8px 25px rgba(0,0,0,0.06);
+      transition:0.4s;
+    }
+
+    .catalog-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .catalog-card h3{
+      color:#8a3f35;
+      margin-bottom:20px;
+      font-size:30px;
+      font-family:'Playfair Display',serif;
+    }
+
+    .catalog-card ul{
+      padding-left:20px;
+    }
+
+    .catalog-card li{
+      margin-bottom:14px;
+      color:#555;
+      line-height:1.8;
+    }
+
+    /* ABOUT */
+
     .about{
       display:grid;
       grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
@@ -232,7 +300,6 @@
     }
 
     .about img{
-      width:100%;
       border-radius:30px;
       box-shadow:0 8px 25px rgba(0,0,0,0.08);
     }
@@ -249,34 +316,7 @@
       margin-bottom:18px;
     }
 
-    .payment-box{
-      background:white;
-      border-radius:30px;
-      padding:45px;
-      text-align:center;
-      box-shadow:0 8px 25px rgba(0,0,0,0.07);
-    }
-
-    .payment-box h3{
-      font-size:30px;
-      color:#8a3f35;
-    }
-
-    .payment-methods{
-      margin-top:30px;
-      display:flex;
-      justify-content:center;
-      gap:20px;
-      flex-wrap:wrap;
-    }
-
-    .pay{
-      padding:16px 24px;
-      background:#f4e7e1;
-      border-radius:16px;
-      font-weight:600;
-      color:#8a3f35;
-    }
+    /* CONTACT */
 
     .contact-grid{
       display:grid;
@@ -304,30 +344,18 @@
       font-weight:600;
     }
 
-    iframe{
-      width:100%;
-      height:350px;
-      border:none;
-      border-radius:25px;
-      margin-top:40px;
-      box-shadow:0 8px 25px rgba(0,0,0,0.08);
-    }
+    /* FOOTER */
 
     footer{
       background:#8a3f35;
       color:white;
       text-align:center;
       padding:35px 20px;
-      margin-top:50px;
     }
 
     footer h3{
       margin-bottom:10px;
       font-size:28px;
-    }
-
-    footer p{
-      margin-bottom:10px;
     }
 
     .footer-links{
@@ -341,8 +369,25 @@
     .footer-links a{
       color:white;
       text-decoration:none;
-      font-weight:500;
     }
+
+    /* WHATSAPP BUTTON */
+
+    .whatsapp-btn{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25D366;
+      color:white;
+      padding:14px 20px;
+      border-radius:50px;
+      text-decoration:none;
+      font-weight:600;
+      box-shadow:0 8px 20px rgba(0,0,0,0.2);
+      z-index:999;
+    }
+
+    /* ANIMATION */
 
     @keyframes fadeIn{
       from{
@@ -355,32 +400,60 @@
       }
     }
 
+    /* MOBILE */
+
     @media(max-width:768px){
 
       nav{
         flex-direction:column;
         gap:15px;
+        padding:15px 5%;
       }
 
       nav ul{
-        flex-wrap:wrap;
+        gap:12px;
         justify-content:center;
       }
 
+      .hero{
+        padding-top:200px;
+      }
+
       .hero h1{
-        font-size:48px;
+        font-size:42px;
+        line-height:1.2;
+      }
+
+      .hero p{
+        font-size:16px;
       }
 
       .section-title h2{
-        font-size:36px;
+        font-size:34px;
       }
 
       .hero-logo{
-        width:130px;
+        width:120px;
       }
+
+      .logo h2{
+        font-size:22px;
+      }
+
+      .about{
+        grid-template-columns:1fr;
+      }
+
+      .menu-grid,
+      .catalog-grid,
+      .contact-grid{
+        grid-template-columns:1fr;
+      }
+
     }
 
   </style>
+
 </head>
 
 <body>
@@ -390,21 +463,26 @@
   <nav>
 
     <div class="logo">
-      <!-- ADD YOUR LOGO IMAGE NAME HERE -->
-      <img src="image.jpg" alt="11:11 Logo">
+
+      <img src="image.jpg" alt="Cafe Logo">
+
       <h2>ELEVENBITES</h2>
+
     </div>
 
     <ul>
+
       <li><a href="#home">Home</a></li>
       <li><a href="#menu">Menu</a></li>
+      <li><a href="#catalog">Boxes</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#payment">Payments</a></li>
       <li><a href="#contact">Contact</a></li>
+
     </ul>
 
   </nav>
- <!-- HERO SECTION -->
+
+  <!-- HERO -->
 
   <section class="hero" id="home">
 
@@ -415,8 +493,8 @@
       <h1>11:11 Make A Wish</h1>
 
       <p>
-        Handcrafted coffee, crunchy bites, creamy momos & unforgettable vibes.
-        Your dream cafe experience starts here.
+        Handcrafted coffee, crunchy bites,
+        creamy momos & unforgettable vibes.
       </p>
 
       <div class="hero-btns">
@@ -425,16 +503,20 @@
           Explore Menu
         </a>
 
-        <a href="https://www.instagram.com/_elevenelevenn_?igsh=Zzlua2s0eXliem84"
+        <a href="https://www.instagram.com/_elevenbites_/"
            target="_blank"
            class="btn secondary">
-          Instagram
+
+           Instagram
+
         </a>
 
         <a href="https://maps.app.goo.gl/tVvWM9btjESNPg847"
            target="_blank"
            class="btn primary">
-          Visit Location
+
+           Visit Location
+
         </a>
 
       </div>
@@ -448,176 +530,79 @@
   <section id="menu">
 
     <div class="section-title">
+
       <h2>Our Signature Menu</h2>
+
       <p>Freshly brewed happiness in every sip & bite.</p>
+
     </div>
 
     <div class="menu-grid">
-
-      <!-- ICY DELIGHTS -->
 
       <div class="menu-card">
 
         <h3>Icy Delights</h3>
 
         <div class="menu-item">
+
           <div class="menu-item-top">
+
             <h4>Classic Cold Coffee</h4>
+
             <span>₹59</span>
+
           </div>
+
           <p>Smooth creamy coffee over ice.</p>
+
         </div>
 
         <div class="menu-item">
+
           <div class="menu-item-top">
+
             <h4>Hazelnut Cold Coffee</h4>
-            <span>₹69</span>
-          </div>
-          <p>Nutty, sweet and refreshing delight.</p>
-        </div>
 
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Caramel Cold Coffee</h4>
             <span>₹69</span>
-          </div>
-          <p>Rich coffee blended with caramel syrup.</p>
-        </div>
 
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Irish Cold Coffee</h4>
-            <span>₹69</span>
           </div>
-          <p>Creamy coffee with Irish flavor.</p>
-        </div>
 
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Iced Americano</h4>
-            <span>₹39</span>
-          </div>
-          <p>Strong espresso chilled with ice.</p>
+          <p>Nutty sweet refreshing delight.</p>
+
         </div>
 
       </div>
-
-      <!-- HOT COFFEE -->
 
       <div class="menu-card">
 
         <h3>Steamy Sips</h3>
 
         <div class="menu-item">
+
           <div class="menu-item-top">
+
             <h4>Hot Coffee</h4>
+
             <span>₹29</span>
+
           </div>
+
           <p>Classic comforting hot coffee.</p>
+
         </div>
 
         <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Hazelnut Coffee</h4>
-            <span>₹39</span>
-          </div>
-          <p>Nutty aromatic coffee delight.</p>
-        </div>
 
-        <div class="menu-item">
           <div class="menu-item-top">
-            <h4>Caramel Coffee</h4>
-            <span>₹39</span>
-          </div>
-          <p>Warm caramel infused coffee.</p>
-        </div>
 
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Irish Coffee</h4>
-            <span>₹39</span>
-          </div>
-          <p>Creamy rich Irish style coffee.</p>
-        </div>
-
-        <div class="menu-item">
-          <div class="menu-item-top">
             <h4>Hot Chocolate</h4>
+
             <span>₹60</span>
+
           </div>
+
           <p>Warm chocolate comfort drink.</p>
-        </div>
 
-      </div>
-
-      <!-- NACHOS -->
-
-      <div class="menu-card">
-
-        <h3>Crunch & Munch</h3>
-
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Veggie Nachos</h4>
-            <span>₹79</span>
-          </div>
-          <p>Crispy nachos loaded with veggies.</p>
-        </div>
-
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Peri Peri Nachos</h4>
-            <span>₹89</span>
-          </div>
-          <p>Fiery crunchy peri peri nachos.</p>
-        </div>
-
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Cheesy Nachos</h4>
-            <span>₹99</span>
-          </div>
-          <p>Golden cheesy snack perfection.</p>
-        </div>
-
-      </div>
-
-      <!-- MOMOS -->
-
-      <div class="menu-card">
-
-        <h3>Momos Special</h3>
-
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Veggie Momos</h4>
-            <span>₹69</span>
-          </div>
-          <p>Soft dumplings with vegetables.</p>
-        </div>
-
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Peri Peri Veg Momos</h4>
-            <span>₹99</span>
-          </div>
-          <p>Crunchy spicy momo delight.</p>
-        </div>
-
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Paneer Momos</h4>
-            <span>₹79</span>
-          </div>
-          <p>Creamy paneer stuffed momos.</p>
-        </div>
-
-        <div class="menu-item">
-          <div class="menu-item-top">
-            <h4>Peri Peri Paneer Momos</h4>
-            <span>₹109</span>
-          </div>
-          <p>Rich paneer tossed perfectly.</p>
         </div>
 
       </div>
@@ -625,198 +610,111 @@
     </div>
 
   </section>
- 
-<li><a href="#catalog">Catalog</a></li> 
- <!-- ABOUT -->
-<section id="about">
 
-  <!-- CATALOG SECTION -->
+  <!-- REFRESHMENT BOXES -->
 
-<section id="catalog" class="catalog-section">
+  <section id="catalog" class="catalog-section">
 
-  <div class="section-title">
-    <h2>Event Catering Catalog</h2>
-    <p>
-      Premium refreshment boxes & catering services for sports,
-      corporate events and celebrations.
-    </p>
-  </div>
+    <div class="section-title">
 
-  <div class="catalog-grid">
+      <h2>Refreshment Boxes</h2>
 
-    <!-- BREAKFAST -->
-
-    <div class="catalog-card">
-
-      <h3>Breakfast Refreshment Box</h3>
-
-      <ul>
-        <li>Poha + Fresh Fruits + Sweet Dish</li>
-
-        <li>
-          Veg Sandwich + Fruit Juice + Veg Puff / Veg Wrap
-        </li>
-      </ul>
+      <p>
+        Premium catering boxes for events,
+        sports meets & celebrations.
+      </p>
 
     </div>
 
-    <!-- SPORTS -->
+    <div class="catalog-grid">
 
-    <div class="catalog-card">
+      <div class="catalog-card">
 
-      <h3>Sports Refreshment Box</h3>
+        <h3>Breakfast Refreshment Box</h3>
 
-      <ul>
+        <ul>
 
-        <li>
-          Veg Sandwich / Veg Wrap / Veg Puff +
-          Fruits + Muffins + Drink
-        </li>
+          <li>Poha + Fresh Fruits + Sweet Dish</li>
 
-        <li>
-          Veg Sandwich / Veg Wrap / Veg Puff +
-          Protein Bar + Hydration Drink + Fruits
-        </li>
+          <li>
+            Veg Sandwich + Fruit Juice +
+            Veg Puff / Veg Wrap
+          </li>
 
-        <li>
-          Veg Salad / Non-Veg Salad +
-          Protein Bar + Hydration Drink
-        </li>
+        </ul>
 
-      </ul>
+      </div>
 
-    </div>
+      <div class="catalog-card">
 
-    <!-- LUNCH -->
-<!-- CATALOG SECTION -->
+        <h3>Sports Refreshment Box</h3>
 
-<section id="catalog" class="catalog-section">
+        <ul>
 
-  <div class="section-title">
-    <h2>Event Catering Catalog</h2>
+          <li>
+            Veg Sandwich / Veg Wrap / Veg Puff +
+            Fruits + Muffins + Any Drink
+          </li>
 
-    <p>
-      Premium refreshment boxes & catering services
-      for sports, corporate events and celebrations.
-    </p>
-  </div>
+          <li>
+            Veg Sandwich / Veg Wrap / Veg Puff +
+            Protein Bar + Hydration Drink + Fruits
+          </li>
 
-  <    <!-- SPORTS BOX -->
+          <li>
+            Veg Salad / Non-Veg Salad +
+            Protein Bar + Hydration Drink
+          </li>
 
-    <div class="catalog-card">
+        </ul>
 
-      <h3>Sports Refreshment Box</h3>
+      </div>
 
-      <ul>
+      <div class="catalog-card">
 
-        <li>
-          Veg Sandwich / Veg Wrap / Veg Puff +
-          Fruits + Muffins + Any Drink
-        </li>
+        <h3>Bulk Event Catering</h3>
 
-        <li>
-          Veg Sandwich / Veg Wrap / Veg Puff +
-          Protein Bar + Hydration Drink + Fruits
-        </li>
+        <ul>
 
-        <li>
-          Veg Salad / Non Veg Salad +
-          Protein Bar + Hydration Drink
-        </li>
+          <li>Corporate Events</li>
+          <li>Sports Events</li>
+          <li>College Festivals</li>
+          <li>Birthday Celebrations</li>
+          <li>Customized Bulk Orders Available</li>
 
-      </ul>
+        </ul>
+
+      </div>
 
     </div>
 
-    <!-- LUNCH -->
-<!-- CATALOG SECTION -->
-<!-- NAVBAR MENU -->
-<li><a href="#catalog">Catalog</a></li>
+  </section>
 
-
-<!-- CATALOG SECTION -->
-
-<!-- ADD THIS INSIDE <head> -->
-
-<link rel="stylesheet" href="style.css">
-
-
-<!-- ADD THIS INSIDE nav <ul> -->
-
-<li><a href="#catalog">Catalog</a></li>
-
-
-
-<!-- PLACE THIS AFTER </section> OF MENU SECTION -->
-
-<!-- CATALOG SECTION -->
-
-<section id="catalog" class="catalog-section">
-
-  <div class="section-title">
-    <h2>Event Catering Catalog</h2>
-
-    <p>
-      Premium refreshment boxes & catering services
-      for sports, corporate events and celebrations.
-    </p>
-  </div>
-
-  <div class="catalog-grid">
-
-   
-
-   
-
-    <!-- LUNCH -->
-
-    <div class="catalog-card">
-
-      <h3>Lunch Catering</h3>
-
-      <ul>
-
-        <li>Customized lunch meals</li>
-
-        <li>Daal • Sabji • Chapatis • Rice</li>
-
-        <li>Premium Veg Thali Service</li>
-
-        <li>
-          Perfect for Corporate & Sports Events
-        </li>
-
-      </ul>
-
-    </div>
-
-  </div>
-
-</section>
- 
+  <!-- ABOUT -->
 
   <section id="about">
 
     <div class="about">
 
-      <img src="logo.jpg" alt="Cafe Logo">
+      <img src="logo.jpg" alt="Cafe Interior">
 
       <div class="about-content">
 
         <h3>About 11:11 Wish</h3>
 
         <p>
-          11:11 Make A Wish is a premium handcrafted coffee cafe designed
-          for coffee lovers and food enthusiasts.
+          11:11 Make A Wish is a premium handcrafted
+          coffee cafe designed for coffee lovers.
         </p>
 
         <p>
-          We serve handcrafted coffees, delicious snacks, creamy momos,
-          refreshment boxes, sports event snacks and corporate catering.
+          We serve handcrafted coffees, delicious snacks,
+          creamy momos and refreshment boxes.
         </p>
 
         <p>
-          Every sip and bite is prepared with warmth, creativity and quality.
+          More than a cafe — it’s a vibe,
+          a memory and a wish.
         </p>
 
       </div>
@@ -825,62 +723,69 @@
 
   </section>
 
-  <!-- PAYMENT -->
-
+  <!-- CONTACT -->
 
   <section id="contact">
 
     <div class="section-title">
+
       <h2>Contact Us</h2>
+
       <p>Book events, catering & cafe orders.</p>
+
     </div>
 
     <div class="contact-grid">
 
       <div class="contact-card">
+
         <h4>Instagram</h4>
 
-        <a href="https://www.instagram.com/_elevenelevenn_?igsh=Zzlua2s0eXliem84"
+        <a href="https://www.instagram.com/_elevenbites_/"
            target="_blank">
-          @_elevenelevenn_
+
+           @_elevenbites_
+
         </a>
+
       </div>
 
       <div class="contact-card">
+
+        <h4>Phone</h4>
+
+        <p>Rahul Sati</p>
+        <p>+91 99711 63323</p>
+
+        <br>
+
+        <p>Deepti Mamgain</p>
+        <p>+91 81785 97592</p>
+
+      </div>
+
+      <div class="contact-card">
+
+        <h4>Email</h4>
+
+        <p>elevennelevennn@gmail.com</p>
+
+      </div>
+
+      <div class="contact-card">
+
         <h4>Location</h4>
 
         <a href="https://maps.app.goo.gl/tVvWM9btjESNPg847"
            target="_blank">
-          Open Google Maps
+
+           Open Google Maps
+
         </a>
-      </div>
 
-      <div class="contact-card">
-        <h4>Email</h4>
-        <p>elevennelevennn@gmail.com</p>
-      </div>
-
-      <div class="contact-card">
-        <h4>Bulk Orders</h4>
-        <p>Sports Events • Corporate Events • Catering</p>
       </div>
 
     </div>
-
-   <!-- PHONE NUMBER -->
-<div class="contact-card">
-    <h3>Phone</h3>
-    <p>  Rahul Sati +91 99711 63323 </p>
-    <p>  Deepti Mamgain +91 81785 97592 </p>
-</div>
-   
-   
-   
-    <!-- GOOGLE MAP -->
-
-    <iframe
-      src="https://maps.google.com/maps?q=11:11%20wish&t=&z=13&ie=UTF8&iwloc=&output=embed">
-    </iframe>
 
   </section>
 
@@ -894,14 +799,18 @@
 
     <div class="footer-links">
 
-      <a href="https://www.instagram.com/_elevenelevenn_?igsh=Zzlua2s0eXliem84"
+      <a href="https://www.instagram.com/_elevenbites_/"
          target="_blank">
-        Instagram
+
+         Instagram
+
       </a>
 
       <a href="https://maps.app.goo.gl/tVvWM9btjESNPg847"
          target="_blank">
-        Google Maps
+
+         Google Maps
+
       </a>
 
     </div>
@@ -912,5 +821,16 @@
 
   </footer>
 
+  <!-- WHATSAPP BUTTON -->
+
+  <a href="https://wa.me/919971163323"
+     class="whatsapp-btn"
+     target="_blank">
+
+     WhatsApp Order
+
+  </a>
+
 </body>
+
 </html>
